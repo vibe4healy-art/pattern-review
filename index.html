@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>2026 模式盤點｜頻率好犀利</title>
+<meta name="claude:search" content="一個年末自我盤點的互動網頁：先為這一年的六個生活面向標記狀態，再回答十個生活小場景，頁面會整理出你最常出現的兩個模式，陪你回想它是不是從前一年就在，最後為下一年寫一張方向卡：主軸、想成為的自己和第一步。可以複製一份自己的盤點摘要。青色與明亮金黃的柔和畫面，像一本安靜的年末筆記。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=LXGW+WenKai+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE: 柔軟、留白、陪伴式；不診斷、不說教，只是陪你回頭看一眼。
+IDEA: 三個年份的軌道——金線穿過 2025、2026（帶著走的模式），在 2027 轉成一顆亮星（方向）。
+PICTURE: 頂部三圈軌道與金線；結尾一張 2027 方向卡。
+COLOUR and TYPE: 霧白＋深青＋明亮金黃（亮點）；夜裡是深青夜空。標題霞鶩文楷，內文 Noto Sans TC。
+LAYOUT: 標題與軌道 → 先看看這一年 → 十個小場景 → 看見你的模式 → 從 2025 帶來的嗎 → 帶去下一步。 */
+:root{color-scheme:light dark;--bg:light-dark(#f3f6f5,#0b1d21);--paper:light-dark(#fff,#11292f);--ink:light-dark(#10292e,#e7f1ef);--soft:light-dark(#4d676b,#9fb9b7);--line:light-dark(#d4e0de,#23424a);--teal:light-dark(#0f5c63,#62c6c6);--tealbg:light-dark(#e3efed,#163840);--gold:#f5c518;--goldink:light-dark(#7a5c00,#f5c518)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"LXGW WenKai TC","Noto Sans TC",serif;font-weight:700;line-height:1.15;text-wrap:balance;margin:0}
+h2{font-size:clamp(24px,3.4vw,32px)}p{margin:.4em 0}
+.wrap{max-width:860px;margin:0 auto;padding:0 max(5vw,16px)}
+.band{padding:clamp(28px,4vw,56px) 0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,30px)}
+.muted{color:var(--soft);font-size:14px}
+button{font:inherit;cursor:pointer}
+button:focus-visible,input:focus-visible,textarea:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.btn{min-height:46px;padding:10px 22px;border-radius:999px;border:0;background:var(--teal);color:light-dark(#fff,#0b1d21);font-weight:700}
+.btn.ghost{background:transparent;color:var(--teal);border:1.5px solid var(--teal)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:16px 0;flex-wrap:wrap}
+.brand{font-family:"LXGW WenKai TC",serif;font-size:19px;font-weight:700;color:var(--teal);text-decoration:none}
+.brand img{display:block;height:clamp(52px,8vw,72px);width:auto}
+.lg-d{display:none!important}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .lg-l{display:none!important}:root:not([data-theme=light]) .lg-d{display:block!important}}
+:root[data-theme=dark] .lg-l{display:none!important}:root[data-theme=dark] .lg-d{display:block!important}
+.top a.link{color:var(--teal);font-size:14px}
+.hero{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:24px;align-items:center;padding-bottom:12px}
+.hero h1{font-size:clamp(34px,5.5vw,52px);margin:.2em 0 .3em}
+.hero .lead{font-size:17px;color:var(--soft);max-width:30em}
+.orbit{width:100%;height:auto;max-height:300px}
+@media(max-width:600px){.hero{grid-template-columns:1fr}.orbit{max-height:200px}}
+</style>
+<header class="wrap">
+  <div class="top">
+    <a class="brand" href="https://vibe4healy.com" aria-label="頻率好犀利 Vibe for Healy"><img class="lg-l" src="logo.png" alt="頻率好犀利 Vibe for Healy" width="640" height="212"><img class="lg-d" src="logo-dark.png" alt="" width="640" height="212"></a>
+    <a class="link" href="https://manifest.vibe4healy.com">顯化證據簿 →</a>
+  </div>
+  <div class="hero">
+    <div>
+      <p class="muted">年末頻率盤點・第一步</p>
+      <h1>2026 模式盤點</h1>
+      <p class="lead">有些事，今年又發生了一次。不是你不夠努力，是有個熟悉的模式，從去年一路陪你走到現在。我們陪你回頭看見它，再帶著清楚的方向，走進 2027。</p>
+      <p class="muted">大約 10 分鐘。答案只存在你自己的瀏覽器裡。</p>
+    </div>
+    <svg class="orbit" viewBox="0 0 400 260" role="img" aria-label="2025、2026、2027 三圈軌道；一條金線從 2025 穿過 2026，轉成一道光，延伸到 2027 的一顆亮星">
+      <defs><radialGradient id="glow"><stop offset="0" stop-color="#f5c518" stop-opacity=".6"/><stop offset="1" stop-color="#f5c518" stop-opacity="0"/></radialGradient></defs>
+      <ellipse cx="88" cy="150" rx="66" ry="60" fill="none" stroke="var(--line)" stroke-width="2"/>
+      <ellipse cx="180" cy="140" rx="76" ry="70" fill="none" stroke="var(--teal)" stroke-width="2.5" opacity=".7"/>
+      <ellipse cx="300" cy="122" rx="86" ry="82" fill="none" stroke="#f5c518" stroke-width="2.5" stroke-dasharray="3 7" stroke-linecap="round"/>
+      <text x="40" y="232" fill="var(--soft)" font-size="15" font-family="LXGW WenKai TC,serif">2025</text>
+      <text x="158" y="232" fill="var(--teal)" font-size="15" font-family="LXGW WenKai TC,serif">2026</text>
+      <text x="282" y="232" fill="var(--goldink)" font-size="15" font-weight="700" font-family="LXGW WenKai TC,serif">2027</text>
+      <path d="M40 176 C 80 110, 120 200, 150 150 S 200 100, 222 132" fill="none" stroke="#f5c518" stroke-width="3.5" stroke-linecap="round" opacity=".55"/>
+      <path d="M222 132 C 250 170, 270 120, 312 92" fill="none" stroke="#f5c518" stroke-width="3.5" stroke-linecap="round"/>
+      <circle cx="312" cy="92" r="40" fill="url(#glow)"/>
+      <path d="M312 74 L317 87 L330 92 L317 97 L312 110 L307 97 L294 92 L307 87 Z" fill="#f5c518"/>
+      <g fill="var(--soft)" opacity=".6"><circle cx="70" cy="110" r="2"/><circle cx="196" cy="196" r="1.6"/><circle cx="350" cy="170" r="2"/><circle cx="260" cy="60" r="1.6"/><circle cx="370" cy="80" r="1.4"/></g>
+    </svg>
+  </div>
+</header>
+
+<style>
+.areas{display:grid;gap:10px;margin-top:14px}
+.area{display:grid;grid-template-columns:4.5em minmax(0,1fr);align-items:center;gap:10px}
+.area b{font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{min-height:44px;padding:8px 16px;border-radius:999px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font-size:15px}
+.chip[aria-pressed=true]{background:var(--tealbg);border-color:var(--teal);color:var(--teal);font-weight:700}
+label.f{display:block;font-weight:500;margin:18px 0 6px}
+input[type=text],textarea{width:100%;font:16px/1.6 inherit;font-family:inherit;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink)}
+textarea{min-height:84px;resize:vertical}
+.step{display:inline-block;font-size:13px;color:var(--goldink);font-weight:700;margin-bottom:6px}
+</style>
+<section class="band"><div class="wrap">
+  <div class="card">
+    <span class="step">1／4　先看看這一年</span>
+    <h2>2026，你走過了什麼？</h2>
+    <p class="muted">不用想得很完整，憑第一個感覺就好。</p>
+    <label class="f" for="word">如果用一個詞形容你的 2026，會是……</label>
+    <input type="text" id="word" maxlength="20" placeholder="例如：撐住、轉彎、慢慢打開">
+    <label class="f">六個面向，今年各自停在哪裡？</label>
+    <div class="areas" id="areas"></div>
+    <label class="f" for="repeat">今年有沒有一件事，好像「又」發生了一次？</label>
+    <textarea id="repeat" placeholder="例如：又一次把自己的計畫往後排；又一次在年底才發現好累"></textarea>
+  </div>
+</div></section>
+
+<style>
+.q{border:0;padding:20px 0;margin:0;border-top:1px solid var(--line)}
+.q:first-of-type{border-top:0}
+.q legend{font-weight:500;font-size:17px;padding:0;margin-bottom:10px}
+.q legend span{color:var(--goldink);font-family:"LXGW WenKai TC",serif;margin-right:6px}
+.opts{display:grid;gap:8px}
+.opt{text-align:start;min-height:46px;padding:10px 16px;border-radius:12px;border:1.5px solid var(--line);background:transparent;color:var(--ink);font-size:15px;line-height:1.5}
+.opt[aria-pressed=true]{border-color:var(--teal);background:var(--tealbg);color:var(--ink);font-weight:500}
+.opt.none{font-size:14px;color:var(--soft);border-style:dashed}
+.prog{position:sticky;bottom:12px;margin-top:18px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:8px 8px 8px 20px;box-shadow:0 6px 20px rgb(0 0 0 / .08)}
+.bar{height:6px;border-radius:9px;background:var(--line);overflow:hidden;flex:1 1 120px}
+.bar i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s}
+</style>
+<section class="band" style="padding-top:0"><div class="wrap">
+  <div class="card">
+    <span class="step">2／4　十個小場景</span>
+    <h2>哪一個最像你？</h2>
+    <p class="muted">選最接近你「實際上會怎麼做」的那個，不是「應該怎麼做」的那個。都不像，就選最後一個。</p>
+    <div id="qs"></div>
+    <div class="prog"><span id="count" class="muted">已回答 0／10</span><div class="bar"><i id="fill"></i></div><button class="btn" id="go">看見我的模式</button></div>
+    <p id="hint" class="muted" role="status"></p>
+  </div>
+</div></section>
+
+<style>
+#result[hidden]{display:none}
+.main{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,.8fr);gap:22px;align-items:start}
+@media(max-width:700px){.main{grid-template-columns:1fr}}
+.pname{font-size:clamp(30px,5vw,44px);margin:.15em 0}
+.pline{font-family:"LXGW WenKai TC",serif;font-size:20px;color:var(--goldink)}
+.blk{margin-top:16px}.blk h3{font-size:17px;color:var(--teal);margin-bottom:4px}
+.blk ul{margin:4px 0;padding-left:1.2em}
+.rows{display:grid;gap:10px}
+.row{display:grid;grid-template-columns:6.5em minmax(0,1fr) 2.6em;align-items:center;gap:8px;font-size:14px}
+.row .t{height:10px;border-radius:9px;background:var(--line);overflow:hidden}
+.row .t i{display:block;height:100%;background:var(--teal)}
+.row.top1 .t i{background:var(--gold)}
+.row span:last-child{text-align:right;color:var(--soft);white-space:nowrap}
+.second{margin-top:18px;padding:14px 16px;border-radius:14px;background:var(--tealbg)}
+.ask{margin-top:18px;padding:16px 18px;border-left:4px solid var(--gold);background:light-dark(#fffbea,#1d3236);border-radius:0 14px 14px 0;font-family:"LXGW WenKai TC",serif;font-size:19px}
+</style>
+<section class="band" id="result" hidden><div class="wrap">
+  <div class="card">
+    <span class="step">看見</span>
+    <div class="main">
+      <div id="mainP"></div>
+      <div>
+        <h3 style="font-size:17px;margin-bottom:10px">六種模式在你身上的分量</h3>
+        <div class="rows" id="rows"></div>
+        <div class="second" id="second"></div>
+      </div>
+    </div>
+    <p class="muted" style="margin-top:18px">這是一個自我覺察的小工具，不是心理或醫療評估。每個人身上都有好幾種模式，它們都曾經保護過你。</p>
+  </div>
+
+  <div class="card" style="margin-top:20px">
+    <span class="step">3／4　它從 2025 就在了嗎？</span>
+    <h2 id="y25title">回頭看看去年</h2>
+    <label class="f">2025 年，這個模式也出現過嗎？</label>
+    <div class="chips" id="y25"></div>
+    <label class="f" for="kept">它替你守住了什麼？</label>
+    <textarea id="kept" placeholder="例如：讓我在關係裡覺得安全、讓我不用面對失敗"></textarea>
+    <label class="f" for="missed">它讓你在 2026 年，錯過或延後了什麼？</label>
+    <textarea id="missed" placeholder="例如：那堂想上的課、一次好好休息、說出真正的想法"></textarea>
+  </div>
+
+  <style>
+  .turn{margin:10px 0 4px;display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);gap:12px;align-items:center;font-family:"LXGW WenKai TC",serif}
+  .turn .from{color:var(--soft);font-size:18px;text-decoration:line-through;text-decoration-color:var(--line)}
+  .turn .to{color:var(--goldink);font-size:clamp(22px,3.4vw,28px);font-weight:700}
+  .turn .arr{color:var(--gold);font-size:26px}
+  @media(max-width:520px){.turn{grid-template-columns:1fr}.turn .arr{transform:rotate(90deg);justify-self:start}}
+  .tag{font-size:11px;color:var(--goldink);margin-left:4px}
+  .compass{margin-top:22px;border-radius:20px;padding:clamp(20px,3vw,30px);background:linear-gradient(150deg,#0f3d44,#0b2a30);color:#eef6f4;position:relative;overflow:hidden}
+  .compass::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;background:radial-gradient(#f5c51866,transparent 70%)}
+  .compass h3{font-size:22px;color:#f5c518;display:flex;align-items:center;gap:8px}
+  .compass dl{margin:14px 0 0;display:grid;grid-template-columns:6.5em minmax(0,1fr);gap:10px 14px;position:relative;z-index:1}
+  .compass dt{color:#9fc4c2;font-size:14px}.compass dd{margin:0;font-size:16px}
+  .compass dd.big{font-family:"LXGW WenKai TC",serif;font-size:21px;color:#fff}
+  .compass .empty{color:#7fa3a1}
+  @media(max-width:520px){.compass dl{grid-template-columns:1fr;gap:2px}.compass dd{margin-bottom:10px}}
+  </style>
+  <div class="card" style="margin-top:20px">
+    <span class="step">4／4　走向 2027</span>
+    <h2>帶著方向，走進新的一年</h2>
+    <p class="muted">模式不用一夜改掉。只要知道自己要往哪裡轉，它就會慢慢鬆開。</p>
+    <div class="turn" id="turn"></div>
+    <label class="f">2027 年，你想讓哪一個面向成為主軸？</label>
+    <div class="chips" id="focus"></div>
+    <label class="f" for="who">2027 年的我，是一個……的人</label>
+    <input type="text" id="who" maxlength="40">
+    <label class="f" for="first">為了靠近他，這個月我先做的一件小事</label>
+    <input type="text" id="first" maxlength="50">
+    <div class="compass" aria-live="polite">
+      <h3><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l2.6 7.4L22 12l-7.4 2.6L12 22l-2.6-7.4L2 12l7.4-2.6z" fill="#f5c518"/></svg>我的 2027 方向卡</h3>
+      <dl id="card"></dl>
+    </div>
+  </div>
+</div></section>
+
+<style>
+.sum{white-space:pre-wrap;background:var(--bg);border:1px dashed var(--line);border-radius:14px;padding:16px;font-size:15px;margin:12px 0}
+.next{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+@media(max-width:700px){.next{grid-template-columns:1fr}}
+.next a{display:block;padding:16px;border-radius:14px;border:1.5px solid var(--line);color:var(--ink);text-decoration:none}
+.next a b{display:block;color:var(--teal);font-family:"LXGW WenKai TC",serif;font-size:18px}
+.next a span{font-size:14px;color:var(--soft)}
+footer{padding:28px 0 40px;color:var(--soft);font-size:14px;text-align:center}
+</style>
+<section class="band" id="take" hidden style="padding-top:0"><div class="wrap">
+  <div class="card">
+    <h2>把這份盤點帶著走</h2>
+    <p class="muted">複製下來，貼進筆記或傳給自己。2027 年卡住的時候，回來看一眼。</p>
+    <div class="sum" id="sum"></div>
+    <div style="display:flex;gap:10px;flex-wrap:wrap;align-items:center">
+      <button class="btn" id="copy">複製我的模式盤點</button>
+      <button class="btn ghost" id="reset">重新開始</button>
+      <span id="copied" class="muted" role="status"></span>
+    </div>
+    <div class="next">
+      <a href="https://line.me/R/ti/p/@751ssdhl"><b>走到第二步</b><span>加入頻率好犀利 LINE，傳你的模式名稱（例如「獨扛模式」），收下我們為這個模式準備的第二步。</span></a>
+      <a href="https://manifest.vibe4healy.com"><b>也看看亮起來的</b><span>模式之外，你這幾年其實也實現了不少。到顯化證據簿把它們點亮。</span></a>
+      <a href="https://focus.vibe4healy.com"><b>寫成焦點聲明</b><span>把「2027 的我」寫成一句焦點聲明，讓 Healy 每天陪你往那裡走。</span></a>
+      <a href="https://vibe4healy.com"><b>讓頻率陪你調整</b><span>想從能量層面陪自己鬆開這個模式，可以看看我們的專家程式與遠距調頻。</span></a>
+    </div>
+    <p style="margin-top:20px">如果你願意，我們在這裡。</p>
+  </div>
+</div></section>
+
+<footer><img class="lg-l" src="logo.png" alt="" width="640" height="212" style="height:44px;width:auto;margin:0 auto 8px;display:block"><img class="lg-d" src="logo-dark.png" alt="" width="640" height="212" style="height:44px;width:auto;margin:0 auto 8px">頻率好犀利 Vibe for Healy・華人頻率世界的策展人與橋接者<br>vibe4healy.com・vibe4healy@gmail.com</footer>
+
+<script>
+{
+const AREAS=['居所','事業','關係','身心','金錢','學習'];
+const ST=['亮起來','原地','卡住'];
+const P={
+C:{n:'照顧者模式',l:'「最後才輪到我」',d:'你很會照顧別人，也常常在不知不覺中，把自己排到隊伍的最後面。',s:['自己的計畫，因為別人的需要一再往後排','累了也不太說，因為「大家都需要我」'],k:'被需要的感覺，和關係裡的安全感',c:'你的時間和心力，很少真正留給自己想做的事',q:'如果先把自己放在前面，我擔心會發生什麼？',t:'「我也在名單上」',w:'照顧別人的同時，也把自己排進行事曆',f:'每週替自己留一段不被打擾的時間，先寫進行事曆'},
+W:{n:'等待模式',l:'「等準備好再開始」',d:'你想得周全，也習慣把條件備齊才出發，只是「準備好」那一天，常常一直沒來。',s:['想做的事放進了「明年再說」','一直在蒐集資料、上課、做功課，卻遲遲沒踏出第一步'],k:'不用面對失敗，也不用被人評價',c:'時間在準備中悄悄流走',q:'如果現在就開始，我最怕看到什麼？',t:'「先開始，再調整」',w:'願意帶著不完美出發',f:'挑一件想了很久的事，做出最小的第一版'},
+S:{n:'獨扛模式',l:'「我自己來就好」',d:'你很能撐，什麼都自己處理，也不太習慣開口請人幫忙。',s:['卡關的時候一個人硬撐','別人說「需要就說」，你說謝謝，但很少真的開口'],k:'不欠人情，事情也在自己手上',c:'很累，而且很多事只能走到一個人走得到的距離',q:'開口請人幫忙時，我擔心別人怎麼看我？',t:'「我可以被支持」',w:'懂得把力氣分出去',f:'開口請一個人，幫我一件小事'},
+F:{n:'遠方模式',l:'「還沒到，就不算」',d:'你的目光總在前方，達成了一件事，很快就看向下一件，卻很少回頭數一數已經走過的路。',s:['想到今年，先想到的是還沒做到的','完成目標時，第一個念頭是「下一個呢」'],k:'一直往前走的動力',c:'看不見自己已經創造了多少，也就很難相信自己能創造更多',q:'如果承認自己已經做到很多，我怕自己會停下來嗎？',t:'「走過的路也算數」',w:'一邊前進，一邊收下自己成果',f:'月底寫下三件這個月已經實現的事'},
+B:{n:'忙碌模式',l:'「停下來會不安」',d:'行程塞得很滿，好像停下來就浪費了時間，但忙完一年，不一定說得出哪些是自己真正想要的。',s:['休息一天就有點不安','答應很多事，用更多事情蓋過卡住的地方'],k:'「我是有價值的」這種感覺',c:'很忙，卻不一定朝著自己想去的方向',q:'如果空出一段時間，我怕面對的是什麼？',t:'「留白也是前進」',w:'清楚知道自己為什麼而忙',f:'從行事曆刪掉一件不是我真正想要的事'},
+H:{n:'隱身模式',l:'「不要太顯眼」',d:'你有能力也有成果，卻習慣把它收起來，覺得自己還不夠格站到前面。',s:['有機會分享成果時，推給別人','別人稱讚時，先說「沒什麼啦」'],k:'不被批評，也不用成為焦點',c:'你的光，被你自己收了起來',q:'如果被很多人看見，我擔心會發生什麼？',t:'「讓自己被看見」',w:'願意讓自己的光被看見',f:'把一個成果分享給至少一個人，被稱讚時只說謝謝'}
+};
+const Q=[
+['有人臨時請你幫忙，而你手上的事也很急。你通常……',[['先幫對方，自己的晚點再說','C'],['答應下來，再自己熬夜把兩件都做完，也不說忙','S'],['答應，然後行程塞得更滿','B'],['默默答應，不太想讓人知道我也有難處','H']]],
+['一個想了很久的計畫，今年……',[['還在準備，想等條件更成熟','W'],['做了一部分，但總覺得還不夠，不算數','F'],['為了別人的事，一直往後排','C'],['做了，但不太敢讓別人知道','H']]],
+['當你達成一個目標，第一個反應是……',[['很快開始想下一個','F'],['鬆一口氣，馬上接下一件事','B'],['覺得是運氣好，或是別人幫忙','H'],['想著「如果早點開始就好了」','W']]],
+['遇到卡關時，你比較常……',[['自己查、自己撐，不想麻煩人','S'],['先停下來，等想清楚再動','W'],['用更多事情把它蓋過去','B'],['先處理身邊人的需要，自己的先放著','C']]],
+['休息一整天、什麼都不做，你的感覺是……',[['有點不安，好像浪費了時間','B'],['會想到還有人需要我','C'],['會想到目標還好遠','F'],['很舒服，但其實常常是在躲一件該開始的事','W']]],
+['有機會在大家面前分享你的成果……',[['推給別人，覺得自己還不夠格','H'],['想等準備得更完整再說','W'],['會接，但全部自己準備，不找人幫','S'],['覺得還沒到值得分享的程度','F']]],
+['說到金錢，今年你最常有的念頭是……',[['先給家人、給別人，自己的需要排後面','C'],['還不夠，要再多一點才安心','F'],['等收入穩一點，再來投資自己','W'],['不太好意思為自己的價值開價','H']]],
+['別人說「需要幫忙就跟我說」，你通常……',[['說謝謝，但很少真的開口','S'],['不想讓對方看到我的狀況','H'],['反過來問對方需不需要幫忙','C'],['忙到沒時間停下來想要什麼幫忙','B']]],
+['回想 2026 年的行事曆，它比較像……',[['塞滿了，但說不太出哪些是我真正想要的','B'],['很多是為了配合別人','C'],['有好幾件「明年再說」的事','W'],['大部分事情，都是我一個人扛','S']]],
+['如果有人問你「今年你實現了什麼？」……',[['一時想不起來，只想到還沒做到的','F'],['會先說「沒什麼啦」','H'],['想到的多半是幫別人完成的','C'],['想到的是「我又撐過了一年」','S']]]
+];
+const KEY='v4h-pattern-2026';
+let S={word:'',areas:{},repeat:'',ans:{},y25:'',kept:'',missed:'',focus:'',who:'',first:'',done:false};
+try{const s=JSON.parse(localStorage.getItem(KEY)||'null');if(s)S=Object.assign(S,s)}catch(e){}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
+const $=id=>document.getElementById(id);
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+
+$('areas').innerHTML=AREAS.map(a=>`<div class="area"><b>${a}</b><div class="chips" role="group" aria-label="${a}">${ST.map(s=>`<button class="chip" data-a="${a}" data-s="${s}" aria-pressed="false">${s}</button>`).join('')}</div></div>`).join('');
+$('qs').innerHTML=Q.map((q,i)=>`<fieldset class="q"><legend><span>${i+1}</span>${q[0]}</legend><div class="opts">${q[1].map(o=>`<button class="opt" data-q="${i}" data-v="${o[1]}" aria-pressed="false">${o[0]}</button>`).join('')}<button class="opt none" data-q="${i}" data-v="N" aria-pressed="false">都不太像我</button></div></fieldset>`).join('');
+$('y25').innerHTML=['有，很像','有一點','沒有，今年才明顯'].map(v=>`<button class="chip" data-y="${v}" aria-pressed="false">${v}</button>`).join('');
+
+function paint(){
+  document.querySelectorAll('[data-a]').forEach(b=>b.setAttribute('aria-pressed',S.areas[b.dataset.a]===b.dataset.s));
+  document.querySelectorAll('[data-q]').forEach(b=>b.setAttribute('aria-pressed',S.ans[b.dataset.q]===b.dataset.v));
+  document.querySelectorAll('[data-y]').forEach(b=>b.setAttribute('aria-pressed',S.y25===b.dataset.y));
+  $('focus').innerHTML=AREAS.map(a=>`<button class="chip" data-fa="${a}" aria-pressed="${S.focus===a}">${a}${S.areas[a]==='卡住'?'<span class="tag">今年卡住</span>':''}</button>`).join('');
+  const n=Object.keys(S.ans).length;
+  $('count').textContent=`已回答 ${n}／10`;$('fill').style.width=n*10+'%';
+}
+function scores(){
+  const avail={},got={};
+  Object.keys(P).forEach(k=>{avail[k]=0;got[k]=0});
+  Q.forEach((q,i)=>{q[1].forEach(o=>avail[o[1]]++);const v=S.ans[i];if(v&&v!=='N')got[v]++});
+  return Object.keys(P).map(k=>({k,v:got[k]/avail[k],n:got[k]})).sort((a,b)=>b.v-a.v||b.n-a.n);
+}
+function showResult(){
+  const sc=scores(),t=sc[0],p=P[t.k],s2=P[sc[1].k];
+  if(t.n===0){$('hint').textContent='你選的大多是「都不太像我」。可以換個角度，想想最累的那幾天，自己是怎麼做的。';return false}
+  $('mainP').innerHTML=`<p class="muted">2026 年，最常陪著你的是</p><h2 class="pname">${p.n}</h2><div class="pline">${p.l}</div><p style="margin-top:10px">${p.d}</p>
+  <div class="blk"><h3>它在 2026 年，可能長這樣</h3><ul>${p.s.map(x=>`<li>${x}</li>`).join('')}</ul></div>
+  <div class="blk"><h3>它一直在替你守住</h3><p>${p.k}</p></div>
+  <div class="blk"><h3>也因為它</h3><p>${p.c}</p></div>
+  <div class="ask">帶去下一步的一個問題：<br>${p.q}</div>`;
+  $('rows').innerHTML=sc.map((x,i)=>`<div class="row${i===0?' top1':''}"><span>${P[x.k].n}</span><div class="t"><i style="width:${Math.round(x.v*100)}%"></i></div><span>${x.n} 題</span></div>`).join('');
+  $('second').innerHTML=sc[1].n?`<b>第二個常出現的：${s2.n}</b><br><span class="muted">${s2.l}　${s2.d}</span>`:'<span class="muted">其他模式在你身上的分量都很輕。</span>';
+  $('y25title').textContent=`「${p.n}」從 2025 就在了嗎？`;
+  $('turn').innerHTML=`<span class="from">${p.l}</span><span class="arr" aria-hidden="true">→</span><span class="to">${p.t}</span>`;
+  $('who').placeholder=`例如：${p.w}`;$('first').placeholder=`例如：${p.f}`;
+  $('result').hidden=false;$('take').hidden=false;drawCard();buildSum();return true;
+}
+function drawCard(){
+  const p=P[scores()[0].k];
+  const v=(x,d)=>x?esc(x):`<span class="empty">${esc(d)}</span>`;
+  $('card').innerHTML=`<dt>轉向</dt><dd>${p.t.replace(/[「」]/g,'')}</dd>
+  <dt>主軸面向</dt><dd>${v(S.focus,'選一個面向')}</dd>
+  <dt>2027 的我</dt><dd class="big">${S.who?'一個'+esc(S.who)+'的人':`<span class="empty">一個${esc(p.w)}的人</span>`}</dd>
+  <dt>這個月的第一步</dt><dd>${v(S.first,p.f)}</dd>
+  <dt>卡住時問自己</dt><dd>${esc(p.q)}</dd>`;
+}
+function buildSum(){
+  const sc=scores(),p=P[sc[0].k];
+  const a=AREAS.filter(x=>S.areas[x]).map(x=>`${x}：${S.areas[x]}`).join('、');
+  const L=['【我的 2026 模式盤點】'];
+  if(S.word)L.push(`這一年的詞：${S.word}`);
+  if(a)L.push(`六個面向：${a}`);
+  if(S.repeat)L.push(`又發生了一次的事：${S.repeat}`);
+  L.push(`最常陪著我的模式：${p.n} ${p.l}`);
+  if(sc[1].n)L.push(`第二個：${P[sc[1].k].n}`);
+  if(S.y25)L.push(`2025 年也出現過嗎：${S.y25}`);
+  if(S.kept)L.push(`它替我守住的：${S.kept}`);
+  if(S.missed)L.push(`它讓我錯過或延後的：${S.missed}`);
+  L.push('','【我的 2027 方向卡】',`轉向：從${p.l}，走向${p.t}`);
+  if(S.focus)L.push(`主軸面向：${S.focus}`);
+  L.push(`2027 的我：一個${S.who||p.w}的人`,`這個月的第一步：${S.first||p.f}`,`卡住時問自己：${p.q}`,'— 頻率好犀利 vibe4healy.com');
+  $('sum').textContent=L.join('\n');
+}
+
+document.addEventListener('click',e=>{
+  const b=e.target.closest('button');if(!b)return;
+  if(b.dataset.a){S.areas[b.dataset.a]=b.dataset.s}
+  else if(b.dataset.q!==undefined){S.ans[b.dataset.q]=b.dataset.v;$('hint').textContent=''}
+  else if(b.dataset.y){S.y25=b.dataset.y}
+  else if(b.dataset.fa){S.focus=b.dataset.fa;drawCard()}
+  else if(b.id==='go'){
+    const n=Object.keys(S.ans).length;
+    if(n<7){$('hint').textContent=`再回答 ${7-n} 題，畫面會更準一點。`;return}
+    if(showResult()){S.done=true;$('result').scrollIntoView({behavior:'smooth'})}
+  }
+  else if(b.id==='copy'){buildSum();navigator.clipboard.writeText($('sum').textContent).then(()=>$('copied').textContent='已複製',()=>$('copied').textContent='沒辦法自動複製，可以直接選取上面的文字')}
+  else if(b.id==='reset'){S={word:'',areas:{},repeat:'',ans:{},y25:'',kept:'',missed:'',focus:'',who:'',first:'',done:false};['word','repeat','kept','missed','who','first'].forEach(i=>$(i).value='');$('result').hidden=true;$('take').hidden=true;window.scrollTo({top:0})}
+  else return;
+  save();paint();if(S.done&&!$('result').hidden)buildSum();
+});
+['word','repeat','kept','missed','who','first'].forEach(id=>{$(id).value=S[id]||'';$(id).addEventListener('input',e=>{S[id]=e.target.value;save();if(!$('take').hidden){buildSum();drawCard()}})});
+paint();
+if(S.done&&Object.keys(S.ans).length>=7)showResult();
+}
+</script>
+</body>
+</html>
